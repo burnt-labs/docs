@@ -36,6 +36,7 @@ Choose your language:
 | [**日本語**](ja.md)     | ライトペーパー全文 — 2026 年 6 月              |
 | [**한국어**](ko.md)     | 라이트페이퍼 전문 — 2026년 6월                |
 | [**Español**](es.md) | Lite paper completo — junio de 2026 |
+| [**Bahasa Indonesia**](id.md) | Lite paper Lengkap — Juni 2026 |
 
 {% hint style="info" %}
 This document is for general information only. It is not investment advice, and it is not an offer to sell or a solicitation to buy any token or other instrument.
