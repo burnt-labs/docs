@@ -26,7 +26,7 @@ Databases are standard in Web2 for storing everything from user profiles to app 
 
 * Use smart contract **on-chain storage** for important, verifiable state.
 * If off-chain data is needed (e.g. large files), consider decentralized solutions like **IPFS**, **Arweave**, or **Jackal**.
-* Indexing services like **SubQuery** or **Numia** can help you efficiently read blockchain data.
+* Indexing services like **SubQuery** or the **DAO DAO indexer** can help you efficiently read blockchain data.
 
 {% hint style="info" %}
 Only use off-chain databases when the data is not critical to contract logic or on-chain interactions or you need do do complex data agregation.

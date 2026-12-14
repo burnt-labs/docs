@@ -38,10 +38,10 @@ At a high level, a typical Verona app consists of the following components:
 Smart contracts are deterministic, upgradeable (via migrations), and auditable, forming the trusted core of your app.
 {% endhint %}
 
-### **Optional Indexer (SubQuery, Numia indexer)**
+### **Optional Indexer (SubQuery, DAO DAO indexer)**
 
 * For apps that require **complex queries, analytics, filtering, or historical lookups**, an indexer is essential.
-* Tools like **SubQuery** or **Numia** parse blockchain data and expose it via **GraphQL** or **REST APIs**, making it easy to power advanced frontend views without querying the chain directly.
+* Tools like **SubQuery** or the **DAO DAO indexer** parse blockchain data and expose it via **GraphQL** or **REST APIs**, making it easy to power advanced frontend views without querying the chain directly.
 * Improves performance, scalability, and responsiveness of your UI.
 
 ### **Optional Storage Layer (IPFS / Jackal)**
