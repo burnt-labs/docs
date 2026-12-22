@@ -48,7 +48,7 @@ Your application's **`redirect_uri`** authorization parameter **must exactly mat
 
 The OAuth2 authorization endpoint **fails closed** on mismatch: if `redirect_uri` does not equal the bound Treasury's current `redirect_url`, authorization is rejected even if an older stored value differed. Fix the Treasury on-chain first, sync the client (see [§3.4](oauth2-app.md#3.4.-updating-redirect-uri-or-branding)), then use the updated URI in your app.
 
-<figure><img src="../../.gitbook/assets/image (9).png" alt=""><figcaption><p>Treasury contract configuration showing redirect URI</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/verona-treasury-parameters.png" alt=""><figcaption><p>Treasury contract configuration showing redirect URI</p></figcaption></figure>
 
 **Example:**
 

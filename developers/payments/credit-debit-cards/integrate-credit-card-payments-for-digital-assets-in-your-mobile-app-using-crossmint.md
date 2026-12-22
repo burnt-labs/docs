@@ -7,7 +7,7 @@ This guide demonstrates how to enable credit card purchases for Digital Assets o
 Here’s a high-level breakdown of how the flow works from the user’s perspective:
 
 ```
-User → Mobile App → Crossmint Checkout → XION Account
+User → Mobile App → Crossmint Checkout → Verona Account
 ```
 
 Let’s dig deeper into the components:
@@ -22,7 +22,7 @@ Here’s what happens under the hood:
 2. Crossmint’s embedded checkout opens inside the app
 3. User enters their credit card info and confirms payment
 4. Crossmint processes the transaction and mints the Digital Asset
-5. Digital Asset is delivered to the user’s XION wallet
+5. Digital Asset is delivered to the user’s Verona wallet
 
 This architecture lets you offer a familiar ecommerce-like UX.
 
@@ -153,8 +153,8 @@ EXPO_PUBLIC_CROSSMINT_API_KEY="your-crossmint-api-key"
 | Variable                                  | Description                                                                 |
 | ----------------------------------------- | --------------------------------------------------------------------------- |
 | EXPO\_PUBLIC\_TREASURY\_CONTRACT\_ADDRESS | Treasury address used for gasless transactions and grantz authorization     |
-| EXPO\_PUBLIC\_RPC\_ENDPOINT               | RPC endpoint for Xion (default: `https://rpc.xion-testnet-2.burnt.com:443`) |
-| EXPO\_PUBLIC\_REST\_ENDPOINT              | REST endpoint for Xion (default: `https://api.xion-testnet-2.burnt.com`)    |
+| EXPO\_PUBLIC\_RPC\_ENDPOINT               | RPC endpoint for Verona (default: `https://rpc.xion-testnet-2.burnt.com:443`) |
+| EXPO\_PUBLIC\_REST\_ENDPOINT              | REST endpoint for Verona (default: `https://api.xion-testnet-2.burnt.com`)    |
 | EXPO\_PUBLIC\_CROSSMINT\_API\_KEY         | Crossmint API key (https://www.crossmint.com/console)                       |
 
 3. Update collection list:
@@ -203,9 +203,7 @@ You should see the following when not logged in:
 
 <figure><img src="../../../.gitbook/assets/Screenshot_1753848239.png" alt="" width="375"><figcaption></figcaption></figure>
 
-After logging in you should see the following:
-
-<figure><img src="../../../.gitbook/assets/Screenshot_1753848264.png" alt="" width="375"><figcaption></figcaption></figure>
+After logging in you should see your collections, each with a price and a **Buy Now** button.
 
 When you click the **Buy Now** button on any collection you will see the following:
 

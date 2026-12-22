@@ -6,7 +6,7 @@ icon: lightbulb
 
 Welcome to **Build on Verona**. If you're coming from Web2 development, this page explains the network, primitives, and how to ship consumer and agentic applications.
 
-**Verona** is the intelligence layer for AI. In narrative, it is a **network and layer**—not “another chain.” The underlying network and CLI still use **XION** on-chain naming (`xion-testnet-2`, `xiond`, on-chain addresses). See [What is Verona?](../about-verona/concepts/overview.md).
+**Verona** is the intelligence layer for AI. In narrative, it is a **network and layer**—not “another chain.” On-chain identifiers and the CLI keep their original names (`xion-testnet-2`, `xiond`, `xion1...` addresses). See [What is Verona?](../about-verona/concepts/overview.md).
 
 ### What you build on
 

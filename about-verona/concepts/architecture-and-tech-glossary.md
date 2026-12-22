@@ -8,7 +8,7 @@ description: Key Terms and Concepts
 
 | Term      | Definition                                                                                                                                                                      |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Verona** | The intelligence layer for AI—the network and layer (not “another chain” in narrative). Verified facts are user-owned and reusable by authorized agents. Product surfaces include Ero (EarnOS) and Burnt Verified; on-chain identifiers remain **XION**. |
+| **Verona** | The intelligence layer for AI—the network and layer (not “another chain” in narrative). Verified facts are user-owned and reusable by authorized agents. Product surfaces include Ero (EarnOS) and Burnt Verified; on-chain identifiers keep their original names (`uxion`, `xiond`, `xion-mainnet-1`). |
 | **Truth Engine** | Verification infrastructure comprising zkTLS (websites), zkEmail (email), zkPassport (identity documents), and App Attestations (mobile apps). Turns claims into provable, reusable facts without exposing underlying data. |
 | **Ero (EarnOS)** | The live consumer surface on Verona. Users verify everyday activity and participate in reward flows with user-owned proofs; EarnOS is the product surface, Ero is the consumer experience. |
 | **Burnt Verified** | The enterprise verification surface—income, employment, and credentials verified at the source without document custody. |

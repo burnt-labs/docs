@@ -69,7 +69,7 @@ Neither axis alone defines the product story: **pairings** matter. The same Meta
 
 ## Multi-wallet “connect” UI (integration shape, not a separate product mode)
 
-Some apps already ship a **wallet list or connection modal** (sometimes reused from another chain’s stack). That layer usually feeds **which signer** your **`getSignerConfig`** factory returns—it does **not** replace the split between **section 2** (session signing after connect) and **section 3** (**`requireAuth`**). As one **illustration** only: a codebase might already depend on a common open-source **multi-wallet connection module** for non-XION chains; you can explore mapping its signer objects into **`SignerConfig`**, then **prove** the result in **`demos/react`** and your own tests—not a third runtime mode in Abstraxion.
+Some apps already ship a **wallet list or connection modal** (sometimes reused from another chain’s stack). That layer usually feeds **which signer** your **`getSignerConfig`** factory returns—it does **not** replace the split between **section 2** (session signing after connect) and **section 3** (**`requireAuth`**). As one **illustration** only: a codebase might already depend on a common open-source **multi-wallet connection module** for non-Verona chains; you can explore mapping its signer objects into **`SignerConfig`**, then **prove** the result in **`demos/react`** and your own tests—not a third runtime mode in Abstraxion.
 
 ---
 

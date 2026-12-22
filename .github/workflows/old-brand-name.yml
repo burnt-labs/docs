@@ -1,0 +1,22 @@
+# Sanctioned bespoke: burnt-labs/github-workflows has no flow for a GitBook docs
+# repository (no package, build or deploy). This job runs one dependency-free script.
+name: Old brand name
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Check for the old network name
+    runs-on: ubicloud-standard-2
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: node scripts/check-xion-name.mjs --list

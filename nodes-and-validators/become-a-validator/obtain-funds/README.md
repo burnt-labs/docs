@@ -1,5 +1,5 @@
 ---
-description: How to obtain funds on XION as a validator
+description: How to obtain funds on Verona as a validator
 ---
 
 # Obtain Funds

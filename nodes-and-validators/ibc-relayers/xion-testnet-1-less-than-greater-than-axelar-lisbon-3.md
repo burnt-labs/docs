@@ -29,7 +29,7 @@ hidden: true
 
 **Denominations**
 
-* AXL on Xion
+* AXL on Verona
 
 ```
 balances:

@@ -1,6 +1,6 @@
 # Crossmint Digital Collectibles Checkout via Credit Card
 
-The Crossmint integration with XION enables a seamless, credit card based NFT checkout experience. This is ideal for onboarding non-crypto native users into platforms where NFT assets are used, such as games, marketplaces, or digital collectibles.
+The Crossmint integration with Verona enables a seamless, credit card based NFT checkout experience. This is ideal for onboarding non-crypto native users into platforms where NFT assets are used, such as games, marketplaces, or digital collectibles.
 
 {% hint style="success" %}
 To import a custom NFT contract into the Crossmint platform, your contract should follow the specific requirements outlined [here](https://docs.crossmint.com/minting/advanced/xion-contracts). These guidelines ensure compatibility with Crossmint’s infrastructure.
@@ -128,8 +128,8 @@ NEXT_PUBLIC_CROSSMINT_API_KEY=your_crossmint_api_key
 | Variable                          | Description                                                                 |
 | --------------------------------- | --------------------------------------------------------------------------- |
 | NEXT\_PUBLIC\_TREASURY\_ADDRESS   | Treasury address used for gasless transactions and grantz authorization     |
-| NEXT\_PUBLIC\_RPC\_URL            | RPC endpoint for Xion (default: `https://rpc.xion-testnet-2.burnt.com:443`) |
-| NEXT\_PUBLIC\_REST\_URL           | REST endpoint for Xion (default: `https://api.xion-testnet-2.burnt.com`)    |
+| NEXT\_PUBLIC\_RPC\_URL            | RPC endpoint for Verona (default: `https://rpc.xion-testnet-2.burnt.com:443`) |
+| NEXT\_PUBLIC\_REST\_URL           | REST endpoint for Verona (default: `https://api.xion-testnet-2.burnt.com`)    |
 | NEXT\_PUBLIC\_CROSSMINT\_API\_KEY | Crossmint API key (https://www.crossmint.com/console)                       |
 
 3. Update collection list:
@@ -174,7 +174,7 @@ When testing the Checkout and credit card payments on staging you’ll need to u
 * **Quickstart: Add a Pay Button**\
   A simple guide to help you quickly add Crossmint's checkout button to your frontend.\
   [https://docs.crossmint.com/payments/pay-button/quickstart](https://docs.crossmint.com/payments/pay-button/quickstart)
-* **Importing a Custom NFT Contract on XION**\
+* **Importing a Custom NFT Contract on Verona**\
   Requirements and steps for registering your own CW721-based contract with Crossmint.\
   [https://docs.crossmint.com/minting/advanced/xion-contracts](https://docs.crossmint.com/minting/advanced/xion-contracts)
 * **Enable Multi-NFT Checkout in a Single Order**\

@@ -36,11 +36,11 @@ To make this much easier, we’ve created a [**quick launch frontend solution**]
 
 1. Go to [https://quickstart.dev.testnet.burnt.com](https://quickstart.dev.testnet.burnt.com) and log in using your **Meta Account**
 
-<figure><img src="../../../../.gitbook/assets/image (102).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/verona-developer-portal-login.jpg" alt=""><figcaption></figcaption></figure>
 
 2. Click the **Launch User Map & Fund Treasury** button
 
-<figure><img src="../../../../.gitbook/assets/image (104).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/verona-quickstart-launch-user-map.png" alt=""><figcaption></figcaption></figure>
 
 Behind the scenes, this:
 
@@ -72,7 +72,7 @@ cd abstraxion-expo-demo
 
 In the **Quick Launch Frontend** click the "**Mobile**" template:
 
-<figure><img src="../../../../.gitbook/assets/image (105).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/verona-quickstart-mobile.png" alt=""><figcaption></figcaption></figure>
 
 There are two options available for copying the variables into your project:
 

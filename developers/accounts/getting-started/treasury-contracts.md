@@ -69,7 +69,7 @@ The **Dashboard** displays all your deployed **Treasury Contracts**. Once you cr
 * Contract details are **stored in your browser's local storage**.
 * Switching **browsers or devices will not retain your deployed contract list**.
 
-<figure><img src="../../../.gitbook/assets/image (45).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/verona-treasury-list.png" alt=""><figcaption></figcaption></figure>
 
 ## Creating a Treasury Contract
 
@@ -78,7 +78,7 @@ To create a new **Treasury Contract**, follow these steps:
 1. Click the **"New Treasury"** button located at the **top right corner** of the Dashboard.
 2. A setup screen will appear, prompting you to configure the contract settings.
 
-<figure><img src="../../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/verona-treasury-create.png" alt=""><figcaption></figcaption></figure>
 
 You must complete the required fields for each module:
 
@@ -113,7 +113,7 @@ The **Fee Grant** section allows you to set up a mechanism to cover gas fees for
 1. **Enter a description** explaining what the grant will cover.
 2. **Select the allowance type** (Basic, Periodic, or Allowed Message Allowance).
 3. **Fill in the required fields** based on the selected allowance type.
-4. Click **"Save"** to finalize and store the Fee Grant configuration.
+4. Click **"Continue"** to store the Fee Grant configuration and open the **Permissions** section.
 
 Once saved, the Fee Grant settings will be applied, which you can see in the "T**reasury Instance Preview**":
 
@@ -146,7 +146,7 @@ This section allows you to define **transaction permissions (allowances)** that 
 
 Once configured, these settings define how your Treasury Contract interacts with users and enforces controlled transaction execution.
 
-<figure><img src="../../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/verona-treasury-create-permission.png" alt=""><figcaption></figcaption></figure>
 
 Once you've entered all the required information, click the **"Add contract grant"** button.
 
@@ -174,35 +174,36 @@ Once those parameters have been added you can scroll down to the bottom of the p
 
 Once a Treasury contract is created, it will appear in the **Dashboard**. To edit it, simply click on the contract from the list, which will open a management screen.
 
-<figure><img src="../../../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/verona-treasury-detail.png" alt=""><figcaption></figcaption></figure>
 
 ### Withdraw Funds
 
 To withdraw any funds sent to the Treasury contract:
 
-1. Click the **"Withdraw Funds"** button.
-2. A withdrawal screen will appear.
-3. Enter the amount to withdraw which transfers funds from the Treasury contract back to the admin account.
+1. Go to the **"Withdraw funds"** section.
+2. Enter the amount to withdraw, in `uxion`. Click **"Total balance"** to fill in the full balance.
+3. Click **"Withdraw"**. The funds move from the Treasury contract to the admin account.
 
-<figure><img src="../../../.gitbook/assets/image (8).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/verona-treasury-withdraw.png" alt=""><figcaption></figcaption></figure>
 
 ### Update Params <a href="#radix-r14" id="radix-r14"></a>
 
 To modify the parameters:
 
-1. Click the **"Update Params"** button.
-2. A configuration screen will load, allowing you to adjust relevant params.
+1. Go to the **"Parameters"** section.
+2. Change the redirect URL, the icon URL or the OAuth2 app setting.
+3. Click **"Confirm"**.
 
-<figure><img src="../../../.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/verona-treasury-parameters.png" alt=""><figcaption></figcaption></figure>
 
 ### Edit Allowance
 
 To edit the allowance:
 
-1. Click the **"Edit"** button under the **Allowance** section.
+1. Click the **"Edit"** button in the **Fee allowance** section.
 2. This will open a screen where you can adjust the allowance parameters.
 
-<figure><img src="../../../.gitbook/assets/image (10).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/verona-treasury-edit-allowance.png" alt=""><figcaption></figcaption></figure>
 
 ### Update and Add Permissions
 
@@ -212,17 +213,17 @@ To add a new permission click the "**Add New**" button.
 
 A screen will open where you can add the new permission:
 
-<figure><img src="../../../.gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/verona-treasury-add-permission.png" alt=""><figcaption></figcaption></figure>
 
 To edit a permission click the "**Edit**" button in the permission listing. A screen will open where you can edit the configuration:
 
-<figure><img src="../../../.gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/verona-treasury-edit-permission.png" alt=""><figcaption></figcaption></figure>
 
 If creating a new grant:
 
 * Select a new **Type URL**.
 * Enter the required field data.
-* Click **"Save"** to create a new Grant Config.
+* Click **"Update"** to create a new Grant Config.
 
 ### Delete a Grant Configs
 

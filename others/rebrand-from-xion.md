@@ -24,7 +24,7 @@ This is a **brand and ticker rename**, not a new token or contract migration. On
 | **Positioning**         | Trust Layer for the Internet / chain abstraction | Intelligence layer for AI                                   |
 | **Primary user story**  | Verify data, abstract blockchain UX              | User-owned verified facts reusable by authorized agents     |
 | **Public framing**      | Often described as a chain                       | A **network and layer**—the chain is how it works           |
-| **Documentation brand** | XION throughout                                  | Verona in narrative; XION where chain precision is required |
+| **Documentation brand** | XION throughout                                  | Verona; `xion` only in technical identifiers               |
 | **Native token symbol** | $XION                                            | $VERONA (on-chain denom `uxion` unchanged)                  |
 | **Product surfaces**    | Infrastructure-first                             | Ero (EarnOS), Burnt Verified                                |
 | **Agent toolkit**       | `xion-agent-toolkit` repo; `xion-toolkit` CLI    | [`verona-agent-toolkit`](https://github.com/burnt-labs/verona-agent-toolkit); `verona-toolkit` CLI |
@@ -35,12 +35,14 @@ Developers should assume continuity for:
 
 * **Chain IDs and network names** — e.g. `xion-testnet-2`, IBC paths, and relayer docs
 * **CLI and daemon** — `xiond` remains the node and transaction CLI
+* **Addresses and denom** — account and contract addresses start with `xion1`, and the base denom is `uxion`
+* **Endpoints, packages and repositories** — RPC and API hosts such as `rpc.xion-mainnet-1.burnt.com`, npm packages such as `@burnt-labs/xion-types`, and repositories such as `burnt-labs/xion.js`
 * **Meta Accounts, Abstraxion, CosmWasm** — same primitives, updated doc paths where renamed
 * **Contract addresses and token balances** — existing holdings stay on the same chain; display name and ticker update to Verona / $VERONA
 * **Validator set and staking** — no restaking, key rotation, or validator re-registration required for the rename; staking rewards and governance continue on the same chain with denom `uxion`
 
 {% hint style="info" %}
-If you see **Verona** in prose and **XION** in a command, config file, or address, that is intentional. Use XION naming anywhere the chain, CLI, or an on-chain identifier must match exactly.
+If you see **Verona** in prose and `xion` in a command, config file, or address, that is intentional. Copy those identifiers exactly as they are written. Some third-party tools, such as Crossmint, still list the network as **Xion**.
 {% endhint %}
 
 ## Why now

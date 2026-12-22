@@ -4,7 +4,7 @@ Building apps on Verona opens the door to a decentralized and user-friendly deve
 
 ## Architectural Overview
 
-<figure><img src="../../../.gitbook/assets/Recommended-Architecture-for-Dapps-on-XION-flow-chart (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/verona-recommended-architecture-flow-chart.png" alt=""><figcaption></figcaption></figure>
 
 At a high level, a typical Verona app consists of the following components:
 

@@ -29,7 +29,7 @@ hidden: true
 
 **Denominations**
 
-* USDC on Xion
+* USDC on Verona
 
 ```
 balances:
