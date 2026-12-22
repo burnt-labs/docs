@@ -68,11 +68,9 @@ Go to [https://quickstart.dev.testnet.burnt.com](https://quickstart.dev.testnet.
 
 1. For the automated installer, click the "**One-liner (Recommended)**" tab under "**Step 4**" and copy the bash command and execute it in your terminal.
 
-<figure><img src="../../../.gitbook/assets/image (126).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/verona-quickstart-mobile.png" alt=""><figcaption></figcaption></figure>
 
 2. Follow the prompts in the terminal:
-
-<figure><img src="../../../.gitbook/assets/image (127).png" alt=""><figcaption></figcaption></figure>
 
 3. We only need the **User Map** (EXPO\_PUBLIC\_USER\_MAP\_CONTRACT\_ADDRESS) and **Treasury** (EXPO\_PUBLIC\_TREASURY\_CONTRACT\_ADDRESS) contract addresses generated for the demo app. Go into the  `xion-mobile-quickstart` directory and copy these values from the `.env.local` file.
 

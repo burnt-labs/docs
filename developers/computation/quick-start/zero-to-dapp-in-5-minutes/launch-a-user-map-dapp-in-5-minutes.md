@@ -38,11 +38,11 @@ To make this much easier, we’ve created a [**quick launch frontend solution**]
 
 1. Go to [https://quickstart.dev.testnet.burnt.com](https://quickstart.dev.testnet.burnt.com) and log in using your **Meta Account**
 
-<figure><img src="../../../../.gitbook/assets/image (102).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/verona-developer-portal-login.jpg" alt=""><figcaption></figcaption></figure>
 
-2. Select "**User Map**" from **Step 1** and click the **Launch User Map & Fund Treasury** button under **Step 2**.
+2. Select "**User Map**" from **Step 1** and click the **Launch User Map & Fund Treasury** button under **Launch Contract**.
 
-<figure><img src="../../../../.gitbook/assets/image (106).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/verona-quickstart-launch-user-map.png" alt=""><figcaption></figcaption></figure>
 
 Behind the scenes, this:
 
@@ -72,7 +72,7 @@ There are two options available for setting up the frontend:
 
 In the **Quick Launch Frontend**, select the **"webapp"** template under **Step 3**.
 
-<figure><img src="../../../../.gitbook/assets/image (107).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/verona-quickstart-web-app.png" alt=""><figcaption></figcaption></figure>
 
 You’ll see two options for setting up your project. **Option 1: One-liner (Recommended)** provides a bash command that automates the entire setup process:
 
@@ -102,7 +102,7 @@ Next, create a `.env.local` file in the root of your project directory.
 
 In the **Quick Launch Frontend**, select the **"webapp"** template:
 
-<figure><img src="../../../../.gitbook/assets/image (108).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/verona-quickstart-web-app.png" alt=""><figcaption></figcaption></figure>
 
 Under the **"Manual Setup"** section, copy the environment variable values and paste them into your `.env.local` file:
 

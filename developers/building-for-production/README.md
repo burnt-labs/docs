@@ -33,4 +33,4 @@ To increase the chances of passing governance and deploying on Mainnet, develope
 1. **Use existing, battle-tested contracts** – Where possible, developers should build on top of widely used and audited contracts to simplify the review process.
 2. **Engage with the community** – Early discussions with the community can help identify concerns and improve the likelihood of governance approval.
 3. **Conduct a security audit** – A professional third-party audit is highly recommended to ensure the contract has no vulnerabilities.
-4. **Follow the governance process** – Refer to [Smart Contract Audits: Process, Costs & Support](deploying-to-mainnet/smart-contract-audits-process-costs-and-support.md) and the [archived governance guide](../../others/archived/governance/governance-process-to-deploying-smart-contracts-to-mainnet.md) for detailed steps.
+4. **Follow the governance process** – Refer to [Smart Contract Audits: Process, Costs & Support](deploying-to-mainnet/smart-contract-audits-process-costs-and-support.md) and [Deploying to Verona Mainnet](deploying-to-mainnet/README.md#required-governance-steps) for detailed steps.

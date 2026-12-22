@@ -4,12 +4,10 @@
 
 ## Faucet Website
 
-You can request Verona testnet tokens directly from the official [Verona faucet](https://faucet.xion.burnt.com). Once on the site:
+You can request Verona testnet tokens directly from the official [Verona faucet](https://dev.testnet.burnt.com/faucet) in the Developer Portal. You don't need to sign in. Once on the page:
 
-1. Select your desired testnet from the dropdown menu in the top-right corner.
-2. Enter your wallet address in the text box.
-3. Click **Continue** to request tokens.
+1. Enter your wallet address.
+2. Select the token you want.
+3. Click **Request tokens**.
 
 Please note that only **one request** can be made every **24 hours**.
-
-<figure><img src="../../.gitbook/assets/image (38).png" alt=""><figcaption></figcaption></figure>

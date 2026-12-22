@@ -4,29 +4,29 @@ Blockchains are **self contained networks** that cannot directly access external
 
 The **Pyth Network** is a decentralized oracle that provides **real-time, high frequency price feeds** for assets like cryptocurrencies, stocks, and commodities. This guide will walk you through integrating Pyth's price feed data into your smart contracts and also querying the data from a frontend app.
 
-## How Pyth pricing works on XION
+## How Pyth pricing works on Verona <a href="#how-pyth-pricing-works-on-xion" id="how-pyth-pricing-works-on-xion"></a>
 
 Pyth is a **pull (on-demand) oracle**, not a push oracle. That means:
 
 * Pyth publishers update prices [off-chain on Pythnet](https://docs.pyth.network/price-feeds/core/how-pyth-works/cross-chain) about every \~400ms.
-* **XION does not automatically receive those updates.**
-* A price only gets written on XION **when someone submits an update transaction to the Pyth contract on the Xion chain**. If nobody triggers updates, the on-chain values can look outdated.
+* **Verona does not automatically receive those updates.**
+* A price only gets written on Verona **when someone submits an update transaction to the Pyth contract on the Verona network**. If nobody triggers updates, the on-chain values can look outdated.
 
 So if you query a feed on the Verona network and see a publish time from months ago, it usually **doesn’t mean the feed is broken,** it means no one has recently pushed an update on the Verona network.
 
 ## Pyth Contracts
 
-Pyth deploys contracts on supported chains, enabling smart contracts on those networks to access pricing data through its decentralized system. You can find the Pyth contract address for XION's networks [here](https://docs.pyth.network/price-feeds/contract-addresses/cosmwasm).
+Pyth deploys contracts on supported chains, enabling smart contracts on those networks to access pricing data through its decentralized system. You can find the Pyth contract address for Verona's networks [here](https://docs.pyth.network/price-feeds/contract-addresses/cosmwasm).
 
 | Network        | Contract Address                                                |
 | -------------- | --------------------------------------------------------------- |
-| Xion Testnet 2 | xion1wptw89weav8tnpgxg4fyhcahgk8yy99lka3w308536ktadkvjwxqe463hl |
+| Verona Testnet | xion1wptw89weav8tnpgxg4fyhcahgk8yy99lka3w308536ktadkvjwxqe463hl |
 
 ## Price Feeds
 
-Pyth provides price feeds for various assets. Each feed has a unique **feed ID**, which is required to query the data. You can find the complete list of available feeds for XION chains [here](https://www.pyth.network/developers/price-feed-ids#cosmwasm-stable).
+Pyth provides price feeds for various assets. Each feed has a unique **feed ID**, which is required to query the data. You can find the complete list of available feeds for the Verona networks [here](https://www.pyth.network/developers/price-feed-ids#cosmwasm-stable).
 
-### Keeping price feeds updated on XION
+### Keeping price feeds updated on Verona <a href="#keeping-price-feeds-updated-on-xion" id="keeping-price-feeds-updated-on-xion"></a>
 
 You have two options, depending on your app:
 
@@ -60,7 +60,7 @@ If your app wants prices to stay fresh **even when nobody is using the App** (li
 
 **When to use this:**
 
-* you need “near-real-time” prices always available on XION
+* you need “near-real-time” prices always available on Verona
 * you don’t want end-users to be the ones paying update gas
 * you run protocol bots/keepers anyway
 

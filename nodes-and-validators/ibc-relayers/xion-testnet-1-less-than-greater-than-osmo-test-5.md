@@ -29,7 +29,7 @@ hidden: true
 
 **Denominations**
 
-* OSMO on Xion
+* OSMO on Verona
 
 ```
 balances:

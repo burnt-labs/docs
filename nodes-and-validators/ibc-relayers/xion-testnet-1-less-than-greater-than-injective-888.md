@@ -29,7 +29,7 @@ hidden: true
 
 **Denominations**
 
-* INJ on Xion
+* INJ on Verona
 
 ```
 balances:

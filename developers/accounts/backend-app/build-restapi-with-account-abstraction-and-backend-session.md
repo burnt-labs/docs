@@ -4,7 +4,7 @@ In this guide, we will walk through building a RESTful API app with session mana
 
 To better understand Account Abstraction you can visit the [Introduction to Account Abstraction](../../../about-verona/concepts/intro-to-account-abstraction.md) page.
 
-A fully functional demo of this app is also available in the [Xion.js](https://github.com/burnt-labs/xion.js/tree/main/apps/backend-session) repository.
+A fully functional demo of this app is also available in the [xion.js](https://github.com/burnt-labs/xion.js/tree/main/apps/backend-session) repository.
 
 ## Requirements
 

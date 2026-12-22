@@ -218,16 +218,16 @@ Before integrating the **Abstraxion SDK** into the application, we first need to
 
 #### **Allowance**
 
-<figure><img src="../../../.gitbook/assets/image (82).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/verona-docustore-allowance.png" alt=""><figcaption></figcaption></figure>
 
 1. Enter a **"Description"** in the respective field. This will reflect the intended purpose of the request.
 2. For the **"Allowance Type"** select "**Basic Allowance**".
 3. In the **"Spend Limit"** field, enter **`0.1`** and select `$VERONA` as the token.
-4. Click the **"Save"** button to apply the configuration.
+4. Click the **"Continue"** button to apply the configuration.
 
 #### **Permission**
 
-<figure><img src="../../../.gitbook/assets/image (83).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/verona-docustore-permission.png" alt=""><figcaption></figcaption></figure>
 
 1. Enter a description in the **"Description"** field. This will reflect the intended purpose of the permission request. This description will be displayed to users when they click **"Allow"** after connecting their account.
 2. For the **"Permission Type"** field, select `Execute on a smart contract`.
@@ -238,7 +238,7 @@ Before integrating the **Abstraxion SDK** into the application, we first need to
    * **"Max Funds"** – Specifies the maximum amount of funds allocated for covering transaction fees.
    * **"Both"** – Allows you to set both options.
 6. Click the **"Add Contract Grant"** button to apply the configuration.
-7. Then click the "**Save**" button which generates the "**Treasury Instance Preview**"
+7. Then click the **"Add Permission"** button to save the permission.
 
 #### **Treasury Params**
 

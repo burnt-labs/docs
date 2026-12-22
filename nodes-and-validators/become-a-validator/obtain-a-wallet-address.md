@@ -2,7 +2,7 @@
 description: How to create a Wallet and obtain Funds
 ---
 
-# Obtain a Xion Wallet Address
+# Obtain a Wallet Address
 
 {% hint style="info" %}
 :warning: **Disclaimer**

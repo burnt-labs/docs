@@ -117,7 +117,7 @@ Before integrating the **Abstraxion SDK** into the application, we first need to
 Once the preview is to your liking click the "**Create**" button to create the Treasury contract.
 
 {% hint style="info" %}
-Learn more about Treasury Contracts [here](../../../others/archived/create-a-gas-less-user-experience/).
+Learn more about Treasury Contracts [here](../getting-started/treasury-contracts.md).
 {% endhint %}
 
 ## Integrating the Abstraxion library

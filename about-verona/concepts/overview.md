@@ -60,7 +60,7 @@ Protocol-level zero-knowledge verification across websites, email, passports, an
 
 Generalized Abstraction embeds account, signature, gas, payment, device, and interoperability abstraction in the protocol. See [Meta Accounts](meta-accounts.md) and [Intro to Account Abstraction](intro-to-account-abstraction.md).
 
-<figure><img src="../../.gitbook/assets/XION Infrastructure Graphic Chain Abstraction 2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/verona-infrastructure-abstraction.png" alt=""><figcaption></figcaption></figure>
 
 **Consensus and execution**
 

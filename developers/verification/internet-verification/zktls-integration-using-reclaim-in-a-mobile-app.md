@@ -136,19 +136,17 @@ We've built a [demo app](https://github.com/burnt-labs/abstraxion-reclaim-demo) 
 
 ### Deploy Required Contracts
 
-Go to [https://quickstart.dev.testnet.burnt.com](https://quickstart.dev.testnet.burnt.com/), log in with your wallet, and select the **RUM (Reclaim User Map)** contract type. Then click **Launch RUM & Fund Treasury** to deploy both contracts.
+Go to [https://quickstart.dev.testnet.burnt.com](https://quickstart.dev.testnet.burnt.com/), log in with your wallet, and select the **RUM (Reclaim User Map)** contract type. Enter `followers_count` as the claim key, then click **Deploy 1 RUM Contract & Create Shared Treasury** to deploy both contracts.
 
-<figure><img src="../../../.gitbook/assets/image (98).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/verona-quickstart-launch-rum.png" alt=""><figcaption></figcaption></figure>
 
 ### Automated Installation <a href="#manual-installation" id="manual-installation"></a>
 
 1. For the automated installer, click the "**One-liner (Recommended)**" tab under "**Step 3**" and copy the bash command and execute it in your terminal.
 
-<figure><img src="../../../.gitbook/assets/image (99).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/verona-quickstart-rum-one-liner.png" alt=""><figcaption></figcaption></figure>
 
 2. Follow the prompts in the terminal:
-
-<figure><img src="../../../.gitbook/assets/image (100).png" alt=""><figcaption></figcaption></figure>
 
 3. Once you've followed all the prompts, the installer will install all the dependencies. You will then need to change in to the app directory:
 

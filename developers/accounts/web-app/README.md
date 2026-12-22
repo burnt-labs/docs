@@ -28,7 +28,7 @@ Each demo wires `AbstraxionProvider` with a different `authentication.type`. Ope
 | **Auto** (recommended) | [sdk-react.demos.burnt.com/auto](https://sdk-react.demos.burnt.com/auto) | Resolves to popup on desktop and redirect on mobile/PWA; state-machine debug panel, session-key and direct signing, manage-authenticators. |
 | **Embedded** | [sdk-react.demos.burnt.com/embedded](https://sdk-react.demos.burnt.com/embedded) | Dashboard inside an iframe—toggle inline (always visible) vs dynamic (button + modal). |
 | **Signer** | [sdk-react.demos.burnt.com/signer-mode](https://sdk-react.demos.burnt.com/signer-mode) | BYO keypair via Turnkey or MetaMask; smart account on top with session-key and direct signing, no dashboard redirects. |
-| **SaaS** | [sdk-react.demos.burnt.com/saas](https://sdk-react.demos.burnt.com/saas) | End-to-end product flow: app login, then a Connect-with-XION-Pay style button that provisions the smart account; both sessions persist with expiry. |
+| **SaaS** | [sdk-react.demos.burnt.com/saas](https://sdk-react.demos.burnt.com/saas) | End-to-end product flow: app login, then a "Connect with … Pay" style button that provisions the smart account; both sessions persist with expiry. |
 
 ## Guides in this section
 
