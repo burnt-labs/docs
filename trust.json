@@ -1,7 +1,9 @@
 {
   "files": {
+    "memory/INDEX.md": "4dbef8cae15b196ccc6b2cc659bda5d9411486caf570e95200f52fe8d50590cc",
+    "memory/notes/verona-brand-chain-identifier-boundary.md": "4f2b43b84cbb032d6e391ee57a360373a397332ed33584fa59984d1dc7f225c3",
     "stats.json": "107a73efd9630377d376ed2e5d084bfdedc6cc960d82975a4239e6da3a480cf8"
   },
-  "sealed": "9400cbd0da578b4648c355c7c0f612816f4c5c5e",
+  "sealed": "2245340a048e3a50b484f5a089b05659560c8353",
   "version": 1
 }
